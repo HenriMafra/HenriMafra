@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=680&lines=AI+Engineering+%26+Multi-Agent+Workflows;AI+Systems+Architecture+%26+LLM+Orchestration;Data+Science+%26+Statistical+Analysis;Intelligent+Automation+%26+Data+Pipelines" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=680&lines=AI-First+Application+%26+Workflow+Architecture;LLM+Orchestration%2C+Prompts+%26+Multi-Agent+Systems;Data+Science+Undergraduate+%7C+SQL+%26+Analytics;Serverless+Internal+Tools+%26+Process+Automation" alt="typing" />
 
 <br>
 <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Blue%20Line.gif" width="100%" height="2px" />
@@ -22,8 +22,8 @@
   <tr>
     <td colspan="2" align="left">
       <samp>
-        Data Science undergraduate (UniCEUB) &amp; IT Intern building AI-assisted automations, data pipelines, and internal web tools.<br>
-        Focused on AI Engineering, Multi-Agent Systems Architecture, LLM integration, and foundational software &amp; data engineering.
+        Data Science undergraduate (UniCEUB) &amp; IT Intern building AI-assisted internal web systems, automated workflows, and analytical dashboards.<br>
+        Focused on AI Engineering, System Architecture design, LLM reliability &amp; security, relational data modeling, and continuous software engineering growth.
       </samp>
     </td>
   </tr>
@@ -33,19 +33,19 @@
 
 <table width="100%">
   <tr>
-    <th align="center">CORE TECHNOLOGIES</th>
+    <th align="center">ECOSYSTEM &amp; DAILY STACK</th>
   </tr>
   <tr>
     <td align="center">
       <br>
-      <img src="https://skillicons.dev/icons?i=python,postgres,ts,js,react,supabase,cloudflare,git,githubactions,powershell&theme=dark" alt="Tech Stack" />
+      <img src="https://skillicons.dev/icons?i=postgres,supabase,cloudflare,git,github,vscode,obsidian,python&theme=dark" alt="Tech Stack" />
       <br><br>
-      <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=388BFD" alt="Python" />
-      <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=388BFD" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=388BFD" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=388BFD" alt="Supabase" />
-      <img src="https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=388BFD" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=388BFD" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/PostgreSQL_/_SQL-000000?style=for-the-badge&logo=postgresql&logoColor=388BFD" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Supabase_(RLS)-000000?style=for-the-badge&logo=supabase&logoColor=388BFD" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Cloudflare_Pages_/_Workers-000000?style=for-the-badge&logo=cloudflare&logoColor=388BFD" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Power_Automate-000000?style=for-the-badge&logoColor=388BFD" alt="Power Automate" />
+      <img src="https://img.shields.io/badge/Power_BI-000000?style=for-the-badge&logoColor=388BFD" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Git_/_GitHub-000000?style=for-the-badge&logo=github&logoColor=388BFD" alt="Git" />
       <br><br>
     </td>
   </tr>
@@ -65,42 +65,42 @@
 
 <table width="100%">
   <tr>
-    <th align="center" colspan="2">AI ENGINEERING &amp; ARCHITECTURE TRACK</th>
+    <th align="center" colspan="2">AI ENGINEERING &amp; ARCHITECTURE FOCUS</th>
   </tr>
   <tr>
-    <th align="left" width="45%">Focus Area</th>
-    <th align="center" width="55%">Ecosystem &amp; Study Stack</th>
+    <th align="left" width="45%">Domain</th>
+    <th align="center" width="55%">Practice &amp; Study Stack</th>
   </tr>
   <tr>
-    <td><b>LLM Integration &amp; Multi-Agent Orchestration</b></td>
+    <td><b>AI-Assisted Engineering &amp; Agents</b></td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Anthropic_/_OpenAI-000000?style=for-the-badge&logoColor=388BFD" alt="LLM APIs" />
-      <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logoColor=ffffff" alt="MCP" />
-      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=388BFD" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Claude_/_OpenAI_/_Gemini-000000?style=for-the-badge&logoColor=388BFD" alt="LLMs" />
+      <img src="https://img.shields.io/badge/Agents_&_MCP-000000?style=for-the-badge&logoColor=ffffff" alt="MCP" />
+      <img src="https://img.shields.io/badge/Ollama_/_LM_Studio-000000?style=for-the-badge&logoColor=388BFD" alt="Local LLMs" />
     </td>
   </tr>
   <tr>
-    <td><b>Intelligent Automation &amp; RPA Workflows</b></td>
+    <td><b>System Design, Security &amp; Reliability</b></td>
     <td align="center">
-      <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=388BFD" alt="n8n" />
-      <img src="https://img.shields.io/badge/Playwright-000000?style=for-the-badge&logoColor=ffffff" alt="Playwright" />
-      <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge&logoColor=388BFD" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Front_/_Serverless_/_DB-000000?style=for-the-badge&logoColor=388BFD" alt="Architecture" />
+      <img src="https://img.shields.io/badge/RLS_&_Secret_Safety-000000?style=for-the-badge&logoColor=ffffff" alt="Security" />
+      <img src="https://img.shields.io/badge/Fallbacks_&_Checkpoints-000000?style=for-the-badge&logoColor=388BFD" alt="Reliability" />
     </td>
   </tr>
   <tr>
-    <td><b>Data Science, Statistics &amp; ML Foundations</b></td>
+    <td><b>Data, Statistics &amp; Analytics</b></td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=388BFD" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=388BFD" alt="Scikit-Learn" />
-      <img src="https://img.shields.io/badge/Power_BI_/_Fabric-000000?style=for-the-badge&logoColor=388BFD" alt="Power BI" />
+      <img src="https://img.shields.io/badge/SQL_&_Star_Schema-000000?style=for-the-badge&logoColor=388BFD" alt="SQL" />
+      <img src="https://img.shields.io/badge/Applied_Statistics-000000?style=for-the-badge&logoColor=ffffff" alt="Statistics" />
+      <img src="https://img.shields.io/badge/Power_BI_/_Streamlit-000000?style=for-the-badge&logoColor=388BFD" alt="BI" />
     </td>
   </tr>
   <tr>
-    <td><b>AI Systems Architecture &amp; Cloud Foundations</b></td>
+    <td><b>Continuous Study Track</b></td>
     <td align="center">
-      <img src="https://img.shields.io/badge/System_Design-000000?style=for-the-badge&logoColor=388BFD" alt="System Design" />
-      <img src="https://img.shields.io/badge/Edge_Workers-000000?style=for-the-badge&logo=cloudflare&logoColor=388BFD" alt="Cloudflare Workers" />
-      <img src="https://img.shields.io/badge/Parquet_/_SQL-000000?style=for-the-badge&logoColor=388BFD" alt="SQL" />
+      <img src="https://img.shields.io/badge/Python_Foundations-000000?style=for-the-badge&logo=python&logoColor=388BFD" alt="Python" />
+      <img src="https://img.shields.io/badge/Embeddings_&_RAG-000000?style=for-the-badge&logoColor=ffffff" alt="RAG" />
+      <img src="https://img.shields.io/badge/AI_Architecture-000000?style=for-the-badge&logoColor=388BFD" alt="AI Architecture" />
     </td>
   </tr>
 </table>
